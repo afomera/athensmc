@@ -5,7 +5,7 @@ git_source(:github) do |repo_name|
   "https://github.com/#{repo_name}.git"
 end
 
-ruby "~> 3.4"
+ruby "~> 4.0"
 
 gem "rails", "~> 7.1.0"
 gem "minitest", "~> 5.0"
@@ -54,7 +54,7 @@ gem "trix-rails", require: "trix"
 # Record Tag helper gem for div_for
 gem "record_tag_helper", github: "rails/record_tag_helper"
 
-gem "attr_encrypted", github: "PagerTree/attr_encrypted", branch: "rails-7-0-support"
+gem "attr_encrypted", "~> 4.2"
 gem "sshkey", "~> 2.0"
 gem "net-ssh"
 

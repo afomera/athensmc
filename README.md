@@ -6,9 +6,9 @@ We strive to promote a fair playing experience for all members and want to encou
 
 ## Setting up local development environment
 
-1. Install Ruby (2.7.1)
+1. Install Ruby (4.0.10)
 2. Install Bundler
-3. Install Rails (6.0 currently)
+3. Install Rails (7.1 currently)
 4. Install PostgreSQL/all requirements for OS (Redis needed!)
 5. Run
 
