@@ -5,7 +5,6 @@ ruby "~> 4.0"
 gem "rails", "~> 8.1.4"
 gem "puma"
 gem "pg"
-gem "redis"
 
 # Assets
 gem "sprockets-rails"

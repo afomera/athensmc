@@ -10,7 +10,7 @@ We strive to promote a fair playing experience for all members and want to encou
 2. Install Bundler
 3. Install Rails (8.1 currently)
 4. Install Node (24) and Yarn
-5. Install PostgreSQL/all requirements for OS (Redis needed!)
+5. Install PostgreSQL/all requirements for OS
 6. Run
 
 - `bundle install`
