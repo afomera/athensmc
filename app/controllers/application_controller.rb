@@ -15,6 +15,12 @@ class ApplicationController < ActionController::Base
   end
   helper_method :user_signed_in_is_whitelisted?
 
+  # Sign ups are closed unless SIGNUPS_ENABLED is set ("false" and "0" count as off).
+  def signups_enabled?
+    ActiveModel::Type::Boolean.new.cast(ENV["SIGNUPS_ENABLED"]) || false
+  end
+  helper_method :signups_enabled?
+
   private
 
   def set_current_user

@@ -9,5 +9,5 @@
     </div>
   <% end %>
 <% else %>
-  <h3 class="text-center">You must <%= link_to "login", new_user_session_path %> or <%= link_to "sign up", new_user_registration_path %> to reply!</h3>
+  <h3 class="text-center">You must <%= link_to "login", new_user_session_path %><% if signups_enabled? %> or <%= link_to "sign up", new_user_registration_path %><% end %> to reply!</h3>
 <% end %>

@@ -76,7 +76,9 @@
           </li>
         <% else %>
           <%= link_to "Sign In", new_user_session_path, class: "nav-item nav-link" %>
-          <%= link_to "Sign Up", new_user_registration_path, class: "nav-item nav-link" %>
+          <% if signups_enabled? %>
+            <%= link_to "Sign Up", new_user_registration_path, class: "nav-item nav-link" %>
+          <% end %>
         <% end %>
       </ul>
     </div>

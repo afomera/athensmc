@@ -18,6 +18,10 @@ We strive to promote a fair playing experience for all members and want to encou
 
 Then you should be good to go!
 
+## Sign ups
+
+New account sign ups are disabled by default. Set `SIGNUPS_ENABLED=true` in the environment to open them.
+
 ## Server
 
 We don't explicitly require you to use Foreman but if you're so inclined..

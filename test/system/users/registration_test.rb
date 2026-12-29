@@ -2,9 +2,13 @@ require "application_system_test_case"
 
 class RegistrationTest < ApplicationSystemTestCase
   setup do
+    @signups_enabled_was = ENV["SIGNUPS_ENABLED"]
+    ENV["SIGNUPS_ENABLED"] = "true"
     visit new_user_registration_url
     complete_registration_form
   end
+
+  teardown { ENV["SIGNUPS_ENABLED"] = @signups_enabled_was }
 
   test "a user who fills out the form correctly is registered" do
     click_on "Create Account"
