@@ -10,9 +10,9 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.0].define(version: 2019_04_28_003451) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_29_070000) do
   # These are extensions that must be enabled in order to support this database
-  enable_extension "plpgsql"
+  enable_extension "pg_catalog.plpgsql"
 
   create_table "casts", id: :serial, force: :cascade do |t|
     t.string "episode"
@@ -88,23 +88,6 @@ ActiveRecord::Schema[7.0].define(version: 2019_04_28_003451) do
     t.datetime "updated_at", null: false
     t.integer "user_id"
     t.index ["user_id"], name: "index_revisions_on_user_id"
-  end
-
-  create_table "servers", force: :cascade do |t|
-    t.string "name"
-    t.string "ip"
-    t.string "game_port"
-    t.string "integer"
-    t.integer "rcon_port"
-    t.integer "query_port"
-    t.string "rcon_password"
-    t.datetime "created_at", null: false
-    t.datetime "updated_at", null: false
-    t.string "ssh_username"
-    t.text "ssh_public_key"
-    t.text "encrypted_ssh_private_key"
-    t.string "encrypted_ssh_private_key_iv"
-    t.string "directory"
   end
 
   create_table "users", id: :serial, force: :cascade do |t|
