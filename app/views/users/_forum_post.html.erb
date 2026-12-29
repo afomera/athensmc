@@ -1,4 +1,4 @@
-<%= div_for forum_post do %>
+<%= tag.div id: dom_id(forum_post), class: "forum_post" do %>
   <div class="forum-post-header">
     <%= link_to user_path(forum_post.user.username) do %>
 

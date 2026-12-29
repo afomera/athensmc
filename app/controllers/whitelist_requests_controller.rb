@@ -22,7 +22,7 @@ class WhitelistRequestsController < ApplicationController
     else
       flash[:alert] =
         "An error occurred while submitting your request. Please refresh to try again."
-      render "index"
+      render "index", status: :unprocessable_content
     end
   end
 

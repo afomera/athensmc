@@ -17,7 +17,7 @@ class RevisionsController < ApplicationController
       flash[:success] = "Revision has been posted to the site."
       redirect_to @revision
     else
-      render :new, status: :unprocessable_entity
+      render :new, status: :unprocessable_content
     end
   end
 
@@ -33,7 +33,7 @@ class RevisionsController < ApplicationController
       flash[:success] = "Revision has been updated."
       redirect_to @revision
     else
-      render :edit, status: :unprocessable_entity
+      render :edit, status: :unprocessable_content
     end
   end
 

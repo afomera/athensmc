@@ -1,7 +1,7 @@
-require("@rails/ujs").start();
-require("local-time").start();
-
-import "@hotwired/turbo-rails";
-import "bootstrap";
-import "trix";
+import "@hotwired/turbo-rails"
+import "bootstrap"
+import LocalTime from "local-time"
+import "trix"
 import "./controllers"
+
+LocalTime.start()

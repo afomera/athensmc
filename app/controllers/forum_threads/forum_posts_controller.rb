@@ -42,7 +42,7 @@ class ForumThreads::ForumPostsController < ApplicationController
       redirect_to @forum_thread
     else
       flash[:alert] = "An error occurred"
-      render :edit, status: :unprocessable_entity
+      render :edit, status: :unprocessable_content
     end
   end
 

@@ -24,8 +24,7 @@
 					Edit
 				<% end %>
 				&nbsp; | &nbsp;
-				<%= link_to revision_path(@revision), method: :delete,
-            		  data: { confirm: 'Are you sure?' } do %>
+				<%= link_to revision_path(@revision), data: {turbo_method: :delete, turbo_confirm: 'Are you sure?' } do %>
 					Delete
 				<% end %>
 			<% end %>

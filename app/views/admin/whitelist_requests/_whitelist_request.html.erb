@@ -25,15 +25,15 @@
   </td>
 
   <td>
-    <%= link_to approve_admin_whitelist_requests_path(whitelist_request.id), method: :patch do %>
+    <%= link_to approve_admin_whitelist_requests_path(whitelist_request.id), data: {turbo_method: :patch} do %>
       Approve
     <% end %>
     &nbsp;
-    <%= link_to deny_admin_whitelist_requests_path(whitelist_request.id), method: :patch do %>
+    <%= link_to deny_admin_whitelist_requests_path(whitelist_request.id), data: {turbo_method: :patch} do %>
       Deny
     <% end %>
     &nbsp;
-    <%= link_to admin_whitelist_requests_path(whitelist_request.id), :method => :delete, data: { confirm: "Are you sure you want to delete #{whitelist_request.user.username}'s request?" } do %>
+    <%= link_to admin_whitelist_requests_path(whitelist_request.id), data: {turbo_method: :delete, turbo_confirm: "Are you sure you want to delete #{whitelist_request.user.username}'s request?" } do %>
       Delete
     <% end %>
   </td>

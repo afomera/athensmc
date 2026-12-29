@@ -8,9 +8,10 @@ We strive to promote a fair playing experience for all members and want to encou
 
 1. Install Ruby (4.0.10)
 2. Install Bundler
-3. Install Rails (7.1 currently)
-4. Install PostgreSQL/all requirements for OS (Redis needed!)
-5. Run
+3. Install Rails (8.1 currently)
+4. Install Node (24) and Yarn
+5. Install PostgreSQL/all requirements for OS (Redis needed!)
+6. Run
 
 - `bundle install`
 - `rails db:create`

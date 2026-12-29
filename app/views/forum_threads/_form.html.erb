@@ -10,7 +10,7 @@
 
   <%= f.fields_for :forum_posts do |p| %>
     <div class="mb-3">
-      <%= p.trix_editor :body, placeholder: "Add your comment" %>
+      <%= trix_editor p, :body, placeholder: "Add your comment" %>
     </div>
   <% end %>
 

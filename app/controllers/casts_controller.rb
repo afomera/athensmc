@@ -19,7 +19,7 @@ class CastsController < ApplicationController
     if @cast.save
       redirect_to @cast
     else
-      render :new
+      render :new, status: :unprocessable_content
     end
   end
 
@@ -36,12 +36,12 @@ class CastsController < ApplicationController
     if @cast.update(casts_params)
       redirect_to @cast
     else
-      render :edit
+      render :edit, status: :unprocessable_content
     end
   end
 
   def destroy
-    render text: "Sorry this functionality is not built in!"
+    render plain: "Sorry this functionality is not built in!"
   end
 
   def suggest

@@ -4,7 +4,7 @@
   <h2>Request #<%= @whitelist_request.id %> - Username: <%= @whitelist_request.user.username %></h2>
   <Br >
   <%= @whitelist_request.status %>
-  <%= link_to approve_admin_whitelist_requests_path(@whitelist_request), method: :patch do %>
+  <%= link_to approve_admin_whitelist_requests_path(@whitelist_request), data: {turbo_method: :patch} do %>
     Approve
   <% end %>
 </div>

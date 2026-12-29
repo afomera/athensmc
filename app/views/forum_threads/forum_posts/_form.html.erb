@@ -1,7 +1,7 @@
 <% if user_signed_in? %>
   <%= form_for [@forum_thread, @forum_post] do |f| %>
     <div class="mb-3">
-      <%= f.trix_editor :body, placeholder: "Write your reply" %>
+      <%= trix_editor f, :body, placeholder: "Write your reply" %>
     </div>
 
     <div class="mb-3">

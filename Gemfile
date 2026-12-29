@@ -1,64 +1,61 @@
 source "https://rubygems.org"
 
-git_source(:github) do |repo_name|
-  repo_name = "#{repo_name}/#{repo_name}" unless repo_name.include?("/")
-  "https://github.com/#{repo_name}.git"
-end
-
 ruby "~> 4.0"
 
-gem "rails", "~> 7.1.0"
-gem "minitest", "~> 5.0"
-gem "sprockets-rails"
+gem "rails", "~> 8.1.4"
 gem "puma"
-gem "sass-rails"
+gem "pg"
+gem "redis"
+
+# Assets
+gem "sprockets-rails"
+gem "cssbundling-rails"
+gem "jsbundling-rails"
 gem "turbo-rails"
 gem "stimulus-rails"
+
+# Accounts & authorization
+gem "devise"
+gem "pundit"
+gem "attr_encrypted", "~> 4.2"
+
+# Models
+gem "friendly_id"
+gem "pg_search"
+gem "groupdate"
+
+# Views
+gem "chartkick"
 gem "jbuilder"
-gem "redis", "~> 4.1"
+gem "kaminari"
+gem "local_time"
+gem "commonmarker"
+gem "html-pipeline"
+gem "sanitize"
+
+# External services
+gem "mojang_api"
+gem "net-ssh"
+gem "slack-notifier"
+gem "sshkey"
+
+gem "tzinfo-data", platforms: %i[windows jruby]
 
 group :development do
   gem "web-console"
-  gem "faker"
   gem "listen"
 end
 
 group :development, :test do
-  gem "capybara"
-  gem "selenium-webdriver"
   gem "debug"
+  gem "standard"
 end
 
 group :test do
-  gem "webmock", "~> 3.6"
-  gem "vcr"
+  gem "capybara"
+  gem "minitest"
   gem "mocha"
+  gem "selenium-webdriver"
+  gem "vcr"
+  gem "webmock"
 end
-gem "tzinfo-data", platforms: [:mingw, :mswin, :x64_mingw, :jruby]
-gem "html-pipeline"
-gem "commonmarker"
-gem "sanitize"
-gem "kaminari"
-gem "local_time"
-gem "devise"
-gem "pundit", "~> 2.1"
-gem "pg"
-gem "pg_search"
-gem "mojang_api", "~> 0.0.2"
-gem "friendly_id", "~> 5"
-gem "sucker_punch"
-gem "slack-notifier"
-gem "chartkick"
-gem "groupdate"
-gem "trix-rails", require: "trix"
-# Record Tag helper gem for div_for
-gem "record_tag_helper", github: "rails/record_tag_helper"
-
-gem "attr_encrypted", "~> 4.2"
-gem "sshkey", "~> 2.0"
-gem "net-ssh"
-
-gem "standard", "~> 1.2"
-
-gem "cssbundling-rails"
-gem "jsbundling-rails"

@@ -8,7 +8,7 @@
     Edit
   <% end %>
   &nbsp;
-  <%= link_to admin_download_path(map_download), :method => :delete, data: { confirm: "Are you sure you want to delete this download?" } do %>
+  <%= link_to admin_download_path(map_download), data: {turbo_method: :delete, turbo_confirm: "Are you sure you want to delete this download?" } do %>
     Delete
   <% end %>
   </td>
