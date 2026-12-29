@@ -6,9 +6,6 @@ class WhitelistRequestsController < ApplicationController
     @whitelist_request = WhitelistRequest.new
   end
 
-  def new
-  end
-
   def create
     @whitelist_request =
       current_user.build_whitelist_request(whitelist_request_params)

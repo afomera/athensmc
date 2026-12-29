@@ -9,16 +9,6 @@ class ForumThreads::ForumPostsController < ApplicationController
 
     authorize @forum_post
     if @forum_post.save
-      # Create Notifications for Posts
-      (@forum_thread.users.uniq - [current_user]).each do |user|
-        Notification.create(
-          recipient: user,
-          actor: current_user,
-          action: "posted",
-          notifiable: @forum_post
-        )
-      end
-
       @forum_thread.touch(:last_post_created_at)
       flash[:success] = "Successfully created your post"
       redirect_to forum_thread_path(

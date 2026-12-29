@@ -22,24 +22,6 @@
 
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
 
-        <!-- Notifications -->
-        <% if user_signed_in? %>
-        <!-- TODO: Fix notifications styling -->
-        <li class="nav-item dropdown d-none" data-behavior="notifications" data-notifications='<%= render template: "notifications/index", formats: [:json] %>'>
-          <a class="nav-item nav-link dropdown-toggle me-md-2" href="#" id="bd-versions" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-            Notifications
-          </a>
-          <div class="dropdown-menu" aria-labelledby="notificationDropdown" data-behavior="notifications-list">
-            <!-- Notifications get inserted here -->
-            <% Notification.includes(:notifiable, :recipient).recent.for_user(current_user).limit(5).each do |notification| %>
-              <%= render partial: "notifications/#{notification.notifiable_type.underscore.pluralize}/#{notification.action}",
-                locals: {notification: notification} %>
-            <% end %>
-          </div>
-        </li>
-        <% end %>
-        <!-- ./notifications -->
-
         <% if !user_signed_in? %>
           <%# Don't show the information to signed in users, as its nested in the dropdown %>
           <%= link_to "Information", information_path, class: "nav-item nav-link" %>

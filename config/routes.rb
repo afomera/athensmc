@@ -5,15 +5,12 @@ Rails.application.routes.draw do
   get "links/minecraft" => "links#minecraft"
   post "links" => "links#create"
 
-  resources :whitelist_requests, path: "join"
+  resources :whitelist_requests, path: "join", only: %w[index create]
   resources :revisions
   resources :casts
 
   resources :downloads, only: %w[index]
 
-  resources :notifications do
-    collection { post :mark_as_read }
-  end
   namespace :admin do
     resources :downloads
     resources :users do
