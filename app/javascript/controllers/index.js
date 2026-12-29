@@ -2,6 +2,3 @@
 // Run that command whenever you add a new controller
 
 import { application } from "./application"
-
-import Admin__ServerConsoleController from "./admin/server_console_controller"
-application.register("admin--server-console", Admin__ServerConsoleController)
