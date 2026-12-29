@@ -16,7 +16,6 @@ gem "stimulus-rails"
 # Accounts & authorization
 gem "devise"
 gem "pundit"
-gem "attr_encrypted", "~> 4.2"
 
 # Models
 gem "friendly_id"
@@ -34,9 +33,7 @@ gem "sanitize"
 
 # External services
 gem "mojang_api"
-gem "net-ssh"
 gem "slack-notifier"
-gem "sshkey"
 
 gem "tzinfo-data", platforms: %i[windows jruby]
 

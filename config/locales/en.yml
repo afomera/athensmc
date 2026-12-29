@@ -46,19 +46,6 @@ en:
       new:
         title: New Forum Thread
   admin:
-    servers:
-      index:
-        title: All Servers
-        subtitle: Click a server to control it
-      show:
-        title: "%{name} Server"
-        subtitle: View the information of your server
-      edit:
-        title: Edit Server
-        subtitle: Change the details of your server
-      new:
-        title: Add Server
-        subtitle: Enter the details of your server
     whitelist_requests:
       index:
         title: Whitelist Requests

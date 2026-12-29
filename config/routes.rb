@@ -25,8 +25,6 @@ Rails.application.routes.draw do
     collection { post :mark_as_read }
   end
   namespace :admin do
-    resources :servers, only: %w[index show new create edit update] do
-    end
     resources :downloads
     resources :users do
       collection do
