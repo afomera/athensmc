@@ -5,8 +5,6 @@
   <h5 class="page-subtitle"><%= t(".subtitle") %></h5>
 
   <div class="page-actions">
-    <%= link_to("Generate Whitelist", whitelisted_admin_users_path(:format => :json),
-      class: "btn btn-primary btn-sm") %>
     <%= link_to("Charts", admin_whitelist_requests_charts_path,
       class: "btn btn-primary btn-sm") %>
   </div>
