@@ -7,7 +7,7 @@ gem "puma"
 gem "pg"
 
 # Assets
-gem "sprockets-rails"
+gem "propshaft"
 gem "cssbundling-rails"
 gem "jsbundling-rails"
 gem "turbo-rails"
